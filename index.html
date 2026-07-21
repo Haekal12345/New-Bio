@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haekal Maulana Aji - Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Menggunakan Font Modern (Poppins) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="#home" class="logo-container">
+        <img
+          src="Foto Formal.jpeg"
+          alt="Foto Profil Haekal"
+          class="profile-pic"
+        />
+        <div class="logo-text">Haekal<span class="dot">.</span></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#experience">Pengalaman</a></li>
+        <li><a href="#contact">Kontak</a></li>
+        <li>
+          <button
+            id="theme-toggle"
+            class="theme-toggle-btn"
+            aria-label="Toggle Dark Mode"
+          >
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <header id="home">
+      <div class="header-container container">
+        <div class="header-left">
+          <div class="image-wrapper">
+            <img
+              src="Foto Formal.jpeg"
+              alt="Foto Profil Besar Haekal"
+              class="home-profile-pic"
+            />
+          </div>
+        </div>
+
+        <div class="header-right">
+          <span class="badge">Selamat Datang 👋</span>
+          <h1>Haekal Maulana Aji</h1>
+          <p class="headline">
+            Informatics Student | AI & Data Science Enthusiast | Tech-Driven
+            Entrepreneur
+          </p>
+          <p class="quote">
+            "Let yesterday be a lesson, today a preparation, for a better
+            tomorrow."
+          </p>
+          <div class="header-actions">
+            <a href="#contact" class="btn-primary">Hubungi Saya</a>
+            <a href="#projects" class="btn-outline">Lihat Proyek</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="about" class="fade-in">
+        <h2>Tentang Saya</h2>
+        <div class="box-card">
+          <p>
+            Saya adalah mahasiswa Teknik Informatika semester 6 yang memiliki
+            minat mendalam pada integrasi teknologi dan bisnis, khususnya
+            pemberdayaan UMKM melalui digitalisasi. Menggabungkan kemampuan
+            teknis di bidang Data Science, Artificial Intelligence, dan
+            Full-Stack Development dengan pengalaman nyata sebagai wirausahawan,
+            saya berdedikasi untuk menciptakan solusi teknologi yang berdampak
+            langsung pada efisiensi operasional bisnis.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="fade-in">
+        <h2>Keahlian Utama</h2>
+        <div class="box-card skills-wrapper">
+          <div class="skills">
+            <span class="skill-tag"
+              ><i class="fa-solid fa-robot"></i> Machine Learning</span
+            >
+            <span class="skill-tag"
+              ><i class="fa-solid fa-brain"></i> Deep Learning (CNN)</span
+            >
+            <span class="skill-tag"
+              ><i class="fa-brands fa-react"></i> React.js</span
+            >
+            <span class="skill-tag"
+              ><i class="fa-solid fa-wind"></i> Tailwind CSS</span
+            >
+            <span class="skill-tag"
+              ><i class="fa-brands fa-python"></i> Python</span
+            >
+            <span class="skill-tag"
+              ><i class="fa-brands fa-laravel"></i> Laravel</span
+            >
+            <span class="skill-tag"
+              ><i class="fa-solid fa-mobile-screen"></i> PWA Development</span
+            >
+            <span class="skill-tag"
+              ><i class="fa-solid fa-chart-line"></i> Business
+              Intelligence</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="fade-in">
+        <h2>Highlight Proyek</h2>
+        <div class="project-grid">
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-bug"></i></div>
+            <h3>Jangkrik.OS</h3>
+            <p>
+              Progressive Web App (PWA) full-stack dengan integrasi AI Assistant
+              kustom untuk mendigitalisasi manajemen operasional, panen, dan
+              keuangan peternakan secara real-time.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-leaf"></i></div>
+            <h3>Project FRESHLY</h3>
+            <p>
+              Membangun model Deep Learning berbasis Computer Vision yang mampu
+              mengklasifikasikan tingkat kematangan dan kelayakan konsumsi
+              produk pertanian secara otomatis.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-store"></i></div>
+            <h3>BANANA GO!</h3>
+            <p>
+              Mengembangkan inisiatif platform e-commerce dan UI/UX fungsional
+              sebagai langkah digitalisasi operasional dan perluasan jangkauan
+              pasar untuk UMKM makanan ringan.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-wallet"></i></div>
+            <h3>DIVIDAS</h3>
+            <p>
+              Merancang dan membangun Sistem Informasi Manajemen terintegrasi
+              berbasis Laravel untuk melacak dan mengelola utang-piutang demi
+              meningkatkan akuntabilitas bisnis kecil.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="fade-in">
+        <h2>Pengalaman</h2>
+        <div class="box-card timeline-container">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <h3>
+              Machine Learning Cohort
+              <span class="date">- Coding Camp powered by DBS</span>
+            </h3>
+            <p>
+              Mengikuti pelatihan intensif pengembangan Machine Learning dan
+              menjadi Ketua dari tim pengembang Capstone Project.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <h3>
+              Business Owner
+              <span class="date">- Usaha Peternakan Mandiri</span>
+            </h3>
+            <p>
+              Mengelola operasional bisnis budidaya secara end-to-end,
+              mengoptimalkan logistik rantai pasok, dan menganalisis pasar lokal
+              untuk efisiensi usaha.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="fade-in">
+        <h2>Kontak</h2>
+        <div class="contact-box">
+          <p>
+            Mari terhubung dan berkolaborasi untuk proyek-proyek inovatif
+            selanjutnya.
+          </p>
+          <div class="contact-buttons">
+            <a href="mailto:haekalma01@gmail.com" class="btn-secondary"
+              ><i class="fa-solid fa-envelope"></i> Email</a
+            >
+            <a
+              href="https://linkedin.com/in/haekal-maulana-aji-268078374"
+              target="_blank"
+              class="btn-linkedin"
+              ><i class="fa-brands fa-linkedin"></i> LinkedIn</a
+            >
+            <a
+              href="https://wa.me/6282216359752"
+              target="_blank"
+              class="btn-whatsapp"
+              ><i class="fa-brands fa-whatsapp"></i> WhatsApp</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 Haekal Maulana Aji. Dibangun dengan fokus pada inovasi dan
+        digitalisasi.
+      </p>
+    </footer>
+
+    <script>
+      const themeToggleBtn = document.getElementById("theme-toggle");
+      const themeIcon = themeToggleBtn.querySelector("i");
+      const body = document.body;
+
+      if (localStorage.getItem("theme") === "dark") {
+        body.classList.add("dark-mode");
+        themeIcon.classList.replace("fa-moon", "fa-sun");
+      }
+
+      themeToggleBtn.addEventListener("click", () => {
+        body.classList.toggle("dark-mode");
+
+        if (body.classList.contains("dark-mode")) {
+          localStorage.setItem("theme", "dark");
+          themeIcon.classList.replace("fa-moon", "fa-sun");
+        } else {
+          localStorage.setItem("theme", "light");
+          themeIcon.classList.replace("fa-sun", "fa-moon");
+        }
+      });
+    </script>
+  </body>
+</html>
